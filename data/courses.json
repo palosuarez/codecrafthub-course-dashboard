@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "FullStack Mastery",
+    "description": "Aprender arquitectura senior",
+    "target_date": "2026-12-31",
+    "status": "Not Started"
+  },
+  {
+    "id": 2,
+    "name": "ejemploq",
+    "description": "oioioiqowioqiwoqiwoqiwoqiwoqiwoqiwoiq",
+    "target_date": "2026-12-12",
+    "status": "Not Started",
+    "completed": true
+  },
+  {
+    "id": 3,
+    "name": "Python Basics",
+    "description": "culebra pro",
+    "target_date": "0323-02-23",
+    "status": "Not Started"
+  }
+]
